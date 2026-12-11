@@ -6,18 +6,14 @@
   <title>Projeto Impacto Jovem | Oportunidades para Jovens em MG</title>
   <meta
     name="description"
-    content="Projeto social gratuito que ajuda jovens de 13 a 21 anos a conquistar oportunidades no mercado de trabalho em Minas Gerais. 15 anos transformando vidas."
+    content="Projeto social gratuito que orienta jovens de 13 a 21 anos para o mercado de trabalho em Minas Gerais. Atuação desde 2009."
   />
 
   <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <meta name="theme-color" content="#f8fafc" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <!-- FUNDO DECORATIVO -->
   <div class="bg-orb orb-1"></div>
   <div class="bg-orb orb-2"></div>
@@ -26,22 +22,22 @@
   <!-- HEADER -->
   <header class="header">
   <div class="container">
-    <a href="#" class="logo" aria-label="Projeto Impacto Jovem">
-      <img src="assets/logo-impacto-jovem.png" alt="Logo Projeto Impacto Jovem" class="logo-img" />
+    <a href="#main-content" class="logo" aria-label="Projeto Impacto Jovem — início">
+      <span class="logo-mark" aria-hidden="true">IJ</span>
       <div class="logo-text">
         <span class="logo-title">Projeto Impacto Jovem</span>
         <span class="logo-subtitle">Projeto social</span>
       </div>
     </a>
 
-      <nav class="nav" id="nav">
+      <nav class="nav" id="nav" aria-label="Navegação principal">
         <a href="#como-funciona">Como Funciona</a>
         <a href="#sobre">Sobre</a>
         <a href="#depoimentos">Depoimentos</a>
         <a href="#faq">Dúvidas</a>
       </nav>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu principal" aria-expanded="false" aria-controls="nav">
         <span></span>
         <span></span>
         <span></span>
@@ -49,11 +45,34 @@
     </div>
   </header>
 
+  <section class="cookie-banner" id="cookieBanner" role="region" aria-labelledby="cookieTitle" aria-describedby="cookieDescription" hidden>
+    <div class="cookie-copy">
+      <h2 id="cookieTitle">Suas escolhas de privacidade</h2>
+      <p id="cookieDescription">Usamos apenas o armazenamento necessário para lembrar sua escolha. Não há ferramenta de marketing configurada no código. Analytics opcional não será carregado sem consentimento e só será ativado se o responsável confirmar que é utilizado. <a href="cookies/">Leia a Política de Cookies</a>.</p>
+      <div class="cookie-preferences" id="cookiePreferences" hidden>
+        <label><input type="checkbox" checked disabled> Necessários para lembrar esta escolha (sempre ativos)</label>
+        <label><input type="checkbox" id="analyticsConsent"> Analytics (opcional)</label>
+        <label><input type="checkbox" id="marketingConsent"> Marketing (nenhum serviço detectado)</label>
+      </div>
+      <p class="cookie-status" id="cookieStatus" role="status" aria-live="polite"></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-button cookie-accept" id="acceptCookies">Aceitar todos</button>
+      <button type="button" class="cookie-button cookie-reject" id="rejectCookies">Rejeitar opcionais</button>
+      <button type="button" class="cookie-button cookie-customize" id="customizeCookies" aria-expanded="false" aria-controls="cookiePreferences">Personalizar</button>
+      <button type="button" class="cookie-button cookie-save" id="saveCookies" hidden>Salvar seleção</button>
+      <button type="button" class="cookie-close" id="closeCookieBanner" aria-label="Fechar aviso de cookies" hidden>Fechar</button>
+    </div>
+  </section>
+
+
+
+  <main id="main-content" tabindex="-1">
   <!-- HERO -->
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <div class="badge">✨ 100% Gratuito • Há 15 anos em MG</div>
+        <div class="badge">✨ 100% Gratuito • Desde 2009 em MG</div>
 
         <h1>
           Ajudamos jovens a conquistar
@@ -72,8 +91,8 @@
 
         <div class="hero-trust">
           <div class="trust-item">
-            <span class="trust-number">15+</span>
-            <span class="trust-label">Anos de atuação</span>
+            <span class="trust-number">2009</span>
+            <span class="trust-label">Ano de fundação</span>
           </div>
           <div class="trust-item">
             <span class="trust-number">13–21</span>
@@ -94,7 +113,7 @@
           </div>
 
           <div class="hero-logo-wrap">
-            <img src="assets/logo-impacto-jovem.png" alt="Logo Impacto Jovem" class="hero-logo" />
+            <span class="hero-wordmark" aria-label="Projeto Impacto Jovem">Impacto<br /><strong>Jovem</strong></span>
           </div>
 
           <div class="hero-card-info">
@@ -162,12 +181,13 @@
         <div class="step">
           <div class="step-number">1</div>
           <div class="step-icon">📋</div>
-          <h3>Pré-Cadastro Online</h3>
+          <h3>Inscrição e orientações</h3>
           <p>
-            O responsável faz o cadastro aqui no site com os dados básicos do jovem.
-            Após análise, enviamos uma senha para comparecimento presencial.
+            Este site é informativo e não possui formulário de cadastro.
+            Confirme diretamente com o responsável pelo projeto se há inscrições abertas
+            e quais são os canais oficiais de atendimento.
           </p>
-          <span class="step-tag">Online</span>
+          <span class="step-tag">Confirme os canais oficiais</span>
         </div>
 
         <div class="step">
@@ -234,7 +254,7 @@
       <div class="section-header">
         <span class="section-badge">Por que confiar</span>
         <h2>Um projeto sério e comprometido</h2>
-        <p>Há 15 anos trabalhando pela juventude de Minas Gerais</p>
+        <p>Atuação voltada à juventude de Minas Gerais desde 2009</p>
       </div>
 
       <div class="diferenciais">
@@ -249,10 +269,9 @@
 
         <div class="diferencial">
           <span class="diferencial-icon">🏛️</span>
-          <h3>15 Anos de História</h3>
+          <h3>Fundada em 2009</h3>
           <p>
-            Desde 2009 ajudando jovens a conquistar oportunidades no mercado de trabalho.
-            São mais de uma década de experiência e credibilidade.
+            A empresa foi fundada em 2009 e atua na orientação de jovens para o mercado de trabalho.
           </p>
         </div>
 
@@ -391,11 +410,11 @@
 
       <div class="faq-list">
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">
             É realmente gratuito? Não vão cobrar nada depois?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-1" aria-hidden="true">
             <p>
               Sim, é 100% gratuito do início ao fim. Não cobramos taxa de inscrição
               ou qualquer outro valor. Nunca. O projeto é mantido por iniciativa privada
@@ -405,11 +424,11 @@
         </div>
 
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">
             Qual a idade para participar?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-2" aria-hidden="true">
             <p>
               Cadastramos jovens de 13 a 21 anos. Para menores de 18 anos,
               é necessário autorização do responsável.
@@ -418,11 +437,11 @@
         </div>
 
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">
             Precisa ter experiência ou cursos?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-3" aria-hidden="true">
             <p>
               Não! Não é necessário experiência ou cursos para realizar o cadastro.
               Nosso foco é justamente ajudar quem está buscando a primeira oportunidade
@@ -432,11 +451,11 @@
         </div>
 
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">
             A prova é eliminatória?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-4" aria-hidden="true">
             <p>
               Não. Nem a prova nem o teste vocacional são eliminatórios.
               Eles servem para conhecermos melhor o perfil do jovem e direcionarmos
@@ -446,11 +465,11 @@
         </div>
 
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5">
             Vocês garantem uma oportunidade?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-5" aria-hidden="true">
             <p>
               Não garantimos, mas preparamos o jovem e auxiliamos na busca por
               oportunidades compatíveis com seu perfil. Ensinamos como buscar vagas
@@ -460,11 +479,11 @@
         </div>
 
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6">
             Os pais podem acompanhar?
-            <span class="faq-icon">+</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-6" aria-hidden="true">
             <p>
               Sim! Inclusive incentivamos que os pais ou responsáveis acompanhem
               as etapas iniciais para conhecerem nosso trabalho e tirarem todas as dúvidas pessoalmente.
@@ -499,16 +518,18 @@
     </div>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-content">
         <div class="footer-brand">
           <div class="footer-logo-line">
-            <img src="assets/logo-impacto-jovem.png" alt="Logo Projeto Impacto Jovem" class="footer-logo-img" />
+            <span class="footer-logo-mark" aria-hidden="true">IJ</span>
             <div>
               <strong>Projeto Impacto Jovem</strong>
-              <p>Transformando o futuro da juventude há 15 anos.</p>
+              <p>Atuação com jovens desde 2009.</p>
             </div>
           </div>
         </div>
@@ -519,6 +540,13 @@
           <a href="#depoimentos">Depoimentos</a>
           <a href="#faq">Dúvidas</a>
         </div>
+
+        <nav class="footer-legal" aria-label="Informações legais">
+          <a href="termos/">Termos de Uso</a>
+          <a href="cookies/">Política de Cookies</a>
+          <span class="privacy-pending" title="Página aguardando os dados de contato do controlador">Privacidade (em preparação)</span>
+          <button class="manage-cookies" id="manageCookies" type="button">Gerenciar cookies</button>
+        </nav>
       </div>
 
       <div class="footer-bottom">
@@ -527,6 +555,8 @@
       </div>
     </div>
   </footer>
+
+
 
   <script src="script.js"></script>
 </body>
